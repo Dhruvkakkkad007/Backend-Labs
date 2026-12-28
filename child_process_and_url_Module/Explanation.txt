@@ -1,0 +1,26 @@
+child_process Module:
+
+
+1.exec() 
+Syntax:
+exec("command", (error, stdout, stderr) => {
+    
+});
+
+A buffer is a temporary storage area in memory (RAM) where data is kept for a short time before it is used.
+
+
+2.spawn()
+Syntax:
+const child = spawn("command", ["arguments"]);
+
+child.stdout.on("data", (data) => {
+    console.log(data.toString());
+});
+
+
+URL Module:
+
+https://www.example.com:8080/products/mobile?id=101&category=electronics#details
+
+   
